@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boss Booth SA</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #2D2D2D;
+    }
+    header {
+      background-color: #1A3C8C;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #2D2D2D;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background-color: #F5C518;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 2.5em;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .tagline {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .collapsible {
+      background-color: #1A3C8C;
+      color: white;
+      cursor: pointer;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+    .active, .collapsible:hover {
+      background-color: #153070;
+    }
+    .content {
+      padding: 0 18px;
+      display: none;
+      overflow: hidden;
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+    }
+    .cta {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .cta a {
+      background-color: #007F5F;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+    footer {
+      background-color: #2D2D2D;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Boss Booth SA</h1>
+  <p>Boosting Local Businesses from Books to Branding</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Empowering Hustlers, Side Businesses & Local Entrepreneurs</h1>
+  <p class="tagline">From registration to branding, bookkeeping to websites — we've got you covered.</p>
+</section>
+
+<section>
+  <h2>📦 Our Services</h2>
+
+  <button class="collapsible">🟢 Starter Boss Kit – R1,800</button>
+  <div class="content">
+    <p>
+      ✅ CIPC Registration<br>
+      ✅ SARS Tax Registration<br>
+      ✅ WhatsApp Business Setup<br>
+      ✅ Invoice/Quote Template<br>
+      ✅ 30-Min Onboarding Call
+    </p>
+  </div>
+
+  <button class="collapsible">🟡 Online Boss Kit – R2,500</button>
+  <div class="content">
+    <p>
+      ✅ One-page Website + WhatsApp Link<br>
+      ✅ Google Business + SEO<br>
+      ✅ Facebook / Instagram setup<br>
+      ✅ Branded email (e.g., info@yourbiz.co.za)
+    </p>
+  </div>
+
+  <button class="collapsible">🔵 Compliant Boss Plan – R950/month</button>
+  <div class="content">
+    <p>
+      ✅ Monthly Bookkeeping<br>
+      ✅ PAYE, VAT, UIF & EMP501<br>
+      ✅ Payslips for 5 staff<br>
+      ✅ SARS submissions + check-ins
+    </p>
+  </div>
+
+  <button class="collapsible">🔴 Total Boss Boost – R4,500</button>
+  <div class="content">
+    <p>
+      ✅ All registrations<br>
+      ✅ 3-page website<br>
+      ✅ Google + Social Setup<br>
+      ✅ Invoice templates + content plan<br>
+      ✅ 1-Hour strategy call
+    </p>
+  </div>
+
+  <button class="collapsible">⚪ Add-On Services</button>
+  <div class="content">
+    <p>
+      • Website redesign – R1,500<br>
+      • Logo design (basic) – R400<br>
+      • SARS tax return clean-up – from R750<br>
+      • VAT registration & setup – R600<br>
+      • Business coaching call – R300/hr<br>
+      • 3-month financial catch-up – from R1,200
+    </p>
+  </div>
+</section>
+
+<div class="cta">
+  <a href="https://wa.me/27682541895" target="_blank">📲 Chat with Us on WhatsApp</a>
+</div>
+
+<footer>
+  <p>© 2025 Boss Booth SA • info@bossboothsa.co.za</p>
+</footer>
+
+<script>
+  const collapsibles = document.querySelectorAll(".collapsible");
+  collapsibles.forEach(btn => {
+    btn.addEventListener("click", function () {
+      this.classList.toggle("active");
+      const content = this.nextElementSibling;
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    });
+  });
+</script>
+
+</body>
+</html>
